@@ -1,0 +1,134 @@
+
+  
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+text-align: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin: 10px;
+    background: #2196F3;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #0b7dda;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Forms */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+textarea { resize: vertical; min-height: 80px; }
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: #e3f2fd;
+    color: #333;
+    font-weight: bold;
+}
+
+tr:hover { background: #f1f7ff; }
+
+/* Badges */
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #fff;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.owner-badge { background-color: #4CAF50; }
+.finder-badge { background-color: #2196F3; }
+
+/* Images */
+img {
+    width: 100px;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Mobile-Friendly Table (Cards) */
+@media screen and (max-width: 768px) {
+    table, thead, tbody, th, td, tr { display: block; }
+    tr { margin-bottom: 15px; border: 1px solid #ccc; padding: 12px; border-radius: 10px; background: #f9f9f9; }
+    td { border: none; padding: 6px 0; }
+    td:before { content: attr(data-label) ": "; font-weight: bold; display: inline-block; width: 120px; }
+    th { display: none; }
+    img { max-width: 100%; height: auto; margin-top: 8px; }
+}
+
+/* Search & Filter Form */
+form input[type="text"], form input[type="date"], form input[type="email"], form select, form textarea {
+    margin-bottom: 10px;
+}
+
+form button[type="submit"] {
+    margin-top: 10px;
+}
+
+/* Optional hover effects for cards */
+tr:hover td, tr:hover td img { transform: scale(1.02); transition: all 0.3s ease; }
+.home {
+text-align: center;
+}
+.center-page {
+text-align: center;
+}
+.container form {
+text-align: left;
+}
